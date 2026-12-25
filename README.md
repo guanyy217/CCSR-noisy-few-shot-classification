@@ -20,7 +20,7 @@ The example contains twenty original EuroSAT draws. Each draw covers uniform and
 | Uniform flips | 81.44 | 76.41 |
 | Text-neighbor flips | 80.56 | 74.14 |
 
-The learner is byte-identical to the sealed AutoDL experiment. Every distributed feature, support index, observed label and query index was checked against the input packets for those original fits. The expected scores come from the verified AutoDL records. The standalone entry point was added for this release. A fresh end-to-end run of that entry point on AutoDL is pending.
+The learner is byte-identical to the sealed AutoDL experiment. Every distributed feature, support index, observed label and query index was checked against the input packets for those original fits. The expected scores come from the verified AutoDL records. The standalone entry point was added for this release. A fresh anonymous clone was verified end to end on Windows x64 with Python 3.13.9, NumPy 2.5.0 and SciPy 1.18.0. A CPU run refitted all 240 cases, matched the per-case archived scores and reproduced all four Table 1 entries.
 
 ## Data attribution
 
