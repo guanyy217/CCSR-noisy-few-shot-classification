@@ -1,0 +1,27 @@
+# CCSR · Classification with Noisy Few-Shot Support Labels
+
+This repository supplies the CCSR learner used for the ICME 2027 manuscript and a feature-level EuroSAT example. It runs the classifier from the frozen support features, observed noisy support labels, class text features and unlabeled query features. Query labels are stored separately and enter the scorer after all predictions have been written.
+
+```bash
+python -m pip install -r requirements.txt
+python reproduce.py
+```
+
+## Configuration
+
+The tuple `(lambda, tau, gamma, beta) = (10, 0.5, 32, 4)` was selected on the development datasets. These settings are frozen across all EuroSAT evaluation splits. The solver stops when the stationarity residual is at most 1e-8. The kernel uses the fixed exponent coefficient 1.75 and the ridge factor encoded in `ccsr.py`. Start with this tuple for the same feature scaling and support protocol. Use separate development tasks to retune those four coefficients for a different setup.
+
+## Example and expected results
+
+The example contains twenty original EuroSAT draws. Each draw covers uniform and text-neighbor labeling errors, two noise levels and 4, 8 and 16 examples per class. This gives 240 fitted configurations and the four EuroSAT cells in Table 1. Evaluation averages per-class accuracies, then averages the 60 results in each cell.
+
+| Noise type | 20% | 40% |
+|---|---:|---:|
+| Uniform flips | 81.44 | 76.41 |
+| Text-neighbor flips | 80.56 | 74.14 |
+
+The learner is byte-identical to the sealed AutoDL experiment. Every distributed feature, support index, observed label and query index was checked against the input packets for those original fits. The expected scores come from the verified AutoDL records. The standalone entry point was added for this release. A fresh end-to-end run of that entry point on AutoDL is pending.
+
+## Data attribution
+
+EuroSAT by Patrick Helber, Benjamin Bischke, Andreas Dengel and Damian Borth, [official repository](https://github.com/phelber/EuroSAT) and [dataset paper](https://arxiv.org/abs/1709.00029). The example contains precomputed visual and text features and the frozen weak-label protocol. Original Sentinel imagery and model weights are not distributed. The visual features derive from modified Copernicus Sentinel data. The original EuroSAT license notice is retained alongside the example.

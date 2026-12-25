@@ -1,0 +1,1816 @@
+{
+  "dataset": "EuroSAT",
+  "parameters": [
+    10,
+    0.5,
+    32,
+    4
+  ],
+  "core_sha256": "266d8c4f1816ebfe65de0ae96505031c070ee19ffa9cdb0ae9758042398ac9f6",
+  "fit_input_sha256": "9b6d89c0608143e76c378bec1c037f4d1821132a194ec83c3bfd1f838daf1172",
+  "label_file_sha256": "bf49b04be1819a152d8165ab469154531435c2c65d7fdf57a8a42df8d4654a2a",
+  "table_1": [
+    {
+      "noise": "flip_random",
+      "rate": 0.2,
+      "paper": "81.44"
+    },
+    {
+      "noise": "flip_random",
+      "rate": 0.4,
+      "paper": "76.41"
+    },
+    {
+      "noise": "flip_confusion",
+      "rate": 0.2,
+      "paper": "80.56"
+    },
+    {
+      "noise": "flip_confusion",
+      "rate": 0.4,
+      "paper": "74.14"
+    }
+  ],
+  "splits": [
+    {
+      "tag": "EuroSAT-3001",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 79.5
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 69.19999999999999
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 83.80000000000001
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 78.0
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 87.3
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 87.1
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 66.7
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 68.5
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 83.0
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 76.6
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 87.6
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 83.10000000000001
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3002",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 79.5
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 67.7
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 85.8
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 82.9
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 88.2
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 82.89999999999999
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 81.1
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 67.5
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 83.7
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 69.89999999999999
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 87.00000000000001
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 84.89999999999999
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3003",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 74.4
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 73.8
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 82.10000000000001
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 78.9
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 86.80000000000001
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 85.7
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 69.5
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 74.70000000000002
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 84.60000000000001
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 77.5
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 86.99999999999999
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 84.79999999999998
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3004",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 75.1
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 70.0
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 82.69999999999999
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 72.60000000000001
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 85.9
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 86.8
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 72.50000000000001
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 64.60000000000001
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 76.49999999999999
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 73.4
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 86.6
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 80.0
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3005",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 69.5
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 71.9
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 79.0
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 78.7
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 86.5
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 85.3
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 75.2
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 62.7
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 78.8
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 71.9
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 83.6
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 76.30000000000001
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3006",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 68.60000000000001
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 59.4
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 82.10000000000001
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 80.7
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 86.6
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 82.8
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 77.8
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 62.1
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 83.0
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 74.60000000000001
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 83.9
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 71.1
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3007",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 76.9
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 58.3
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 84.80000000000001
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 73.9
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 86.1
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 85.8
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 74.2
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 68.39999999999999
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 84.5
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 76.70000000000002
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 85.6
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 81.8
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3008",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 78.49999999999999
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 57.3
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 83.0
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 80.80000000000001
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 87.9
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 83.6
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 78.0
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 61.90000000000001
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 80.60000000000001
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 74.49999999999999
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 85.50000000000001
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 84.2
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3009",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 77.60000000000001
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 63.800000000000004
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 80.69999999999999
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 77.99999999999999
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 84.2
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 83.5
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 76.89999999999999
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 58.4
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 80.60000000000001
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 79.3
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 84.59999999999998
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 80.60000000000001
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3010",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 62.4
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 63.000000000000014
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 85.6
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 78.4
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 87.70000000000002
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 83.9
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 71.7
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 54.900000000000006
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 85.2
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 71.7
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 82.9
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 75.0
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3011",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 79.9
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 68.0
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 83.7
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 82.0
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 86.30000000000001
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 84.3
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 72.8
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 64.60000000000001
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 83.5
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 79.3
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 85.8
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 76.2
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3012",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 80.80000000000001
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 63.99999999999999
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 85.1
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 83.6
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 87.4
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 82.1
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 76.1
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 64.8
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 82.1
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 79.39999999999999
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 86.0
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 82.2
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3013",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 71.50000000000001
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 67.9
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 82.69999999999999
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 81.2
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 87.4
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 84.89999999999999
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 70.3
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 60.699999999999996
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 83.09999999999998
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 77.60000000000001
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 84.3
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 79.60000000000001
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3014",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 81.19999999999999
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 66.6
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 85.50000000000001
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 76.5
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 87.80000000000001
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 80.60000000000001
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 81.10000000000002
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 71.10000000000001
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 83.10000000000001
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 69.5
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 86.9
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 80.60000000000001
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3015",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 80.60000000000001
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 74.0
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 82.60000000000002
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 80.3
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 87.10000000000001
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 84.5
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 80.80000000000001
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 77.2
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 80.60000000000001
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 77.90000000000002
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 85.10000000000002
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 83.10000000000001
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3016",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 69.6
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 68.60000000000001
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 78.10000000000001
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 80.7
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 84.59999999999998
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 79.4
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 66.49999999999999
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 66.60000000000001
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 82.0
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 74.9
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 83.6
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 74.8
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3017",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 74.8
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 67.0
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 81.8
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 75.8
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 86.1
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 84.39999999999999
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 73.10000000000001
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 74.1
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 80.7
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 75.50000000000001
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 86.5
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 82.6
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3018",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 74.9
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 75.9
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 85.39999999999999
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 84.00000000000001
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 85.50000000000001
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 84.3
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 75.7
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 69.0
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 82.9
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 81.2
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 85.9
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 80.5
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3019",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 74.7
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 53.19999999999999
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 83.5
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 82.8
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 85.60000000000001
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 86.0
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 76.1
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 69.9
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 76.30000000000001
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 80.1
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 84.69999999999999
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 81.69999999999999
+        }
+      ]
+    },
+    {
+      "tag": "EuroSAT-3020",
+      "cases": [
+        {
+          "case": 0,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 68.8
+        },
+        {
+          "case": 1,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 66.5
+        },
+        {
+          "case": 2,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 79.10000000000001
+        },
+        {
+          "case": 3,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 71.50000000000001
+        },
+        {
+          "case": 4,
+          "noise": "flip_random",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 85.6
+        },
+        {
+          "case": 5,
+          "noise": "flip_random",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 79.4
+        },
+        {
+          "case": 6,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 4,
+          "expected_macro_accuracy": 71.6
+        },
+        {
+          "case": 7,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 4,
+          "expected_macro_accuracy": 67.2
+        },
+        {
+          "case": 8,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 8,
+          "expected_macro_accuracy": 82.0
+        },
+        {
+          "case": 9,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 8,
+          "expected_macro_accuracy": 76.6
+        },
+        {
+          "case": 10,
+          "noise": "flip_confusion",
+          "rate": 0.2,
+          "shots": 16,
+          "expected_macro_accuracy": 85.7
+        },
+        {
+          "case": 11,
+          "noise": "flip_confusion",
+          "rate": 0.4,
+          "shots": 16,
+          "expected_macro_accuracy": 78.4
+        }
+      ]
+    }
+  ]
+}
