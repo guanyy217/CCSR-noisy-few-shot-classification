@@ -1,5 +1,19 @@
 # CCSR · Classification with Noisy Few-Shot Support Labels
 
+## Reproduce the figures
+
+[绘图代码、数据和中文说明](figures/README.md) · [Plotting inputs and Python scripts](figures/)
+
+Use a separate Python environment for the plotting dependencies. From the repository root, run
+
+~~~bash
+python -m pip install -r figures/requirements.txt
+python figures/reproduce.py --out plots
+~~~
+
+For the original photographs, see the local input options in the figure guide. The default offline example uses editable diagrams in their place.
+
+
 This repository supplies the CCSR learner used for the ICME 2027 manuscript and a feature-level EuroSAT example. It runs the classifier from the frozen support features, observed noisy support labels, class text features and unlabeled query features. Query labels are stored separately and enter the scorer after all predictions have been written.
 
 ```bash

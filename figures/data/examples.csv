@@ -1,0 +1,3 @@
+folder,filename,index,scene,example_label,center_x_pt,top_pt,side_pt,caption,color,rgb_sha256
+swimming_pool,swimmingpool268.jpg,27467,swimming pool,tennis court,63,18,99,Mislabeled swimming pool,firebrick,55a53dbbea8020db324f7c528f7021029bce324494f529b37c9062c5b5448d09
+tennis_court,tenniscourt626.jpg,28625,tennis court,tennis court,187,18,99,Correctly labeled court,xkcd:cobalt blue,085a0325128b189f9b0bddd497b8ab8cbee0cc4b8d7d6cc56e9b243b787b9ccb
